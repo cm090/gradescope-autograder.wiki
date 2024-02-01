@@ -10,7 +10,7 @@ This repository includes autograder templates for the four types of programming 
 - Manually graded homework. Students will upload their files to Gradescope, which are to be graded offline and by hand. This is commonly used for graphics assignments and other programs where JUnit tests would be infeasible. This template will check to ensure all necessary files are submitted.
 - Manually graded exams. Students will upload a small file to retrieve starter code, then upload their solutions when finished. Submissions are to be downloaded and graded by hand. This template will check to ensure all necessary files are submitted.
 
-## Attributions
+## Acknowledgements
 
 I would like to thank the following people:
 - All former and current CSSE220 students and teaching assistants for their contributions to this project. They have rigorously tested the system and provided valuable feedback to make the autograder work for everyone.
