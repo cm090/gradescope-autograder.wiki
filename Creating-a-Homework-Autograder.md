@@ -1,4 +1,6 @@
-**NOTE: The builder tool is not yet complete. Please follow the guide below for the time being.**
+**Note**: The builder tool automates this process. With the autograder template and starter code on your machine, download and run [this executable](https://github.com/cm090/gradescope-autograder/releases/download/latest/AutograderBuilder.jar).
+
+### Follow the steps below if you are creating an autograder without the builder tool
 
 1. Make sure you have cloned the [repository](https://github.com/cm090/gradescope-autograder) and have the homework starter code on your computer before continuing.
 2. Copy the `templates/homework` folder to a location outside of the repository.
