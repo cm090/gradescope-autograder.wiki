@@ -101,7 +101,7 @@ Click *Save* (5) to complete the assignment setup.
 
 ![image](https://github.com/user-attachments/assets/df84c29f-3638-471d-aca2-62f354db43cd)
 
-## Testing the Autograder
+## Test the autograder
 
 To thoroughly test the autograder, use the *Test Autograder* link with the following variations:
 - The original starter code
