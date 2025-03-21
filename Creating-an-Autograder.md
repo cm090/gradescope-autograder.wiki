@@ -75,8 +75,9 @@ Click *Save* (5) to complete the assignment setup.
    - Navigate to the root directory of the starter code project (4, not `src`)
    - Select all `.java` files required for unit tests that will not be edited by the student (5)
    - Set the Type to `homework` if applicable (6)
-   - Edit the *Classes* list (7) to only include those that contain unit tests (8, will usually have `Test` in the package name)
+   - **IMPORTANT:** Edit the *Classes* list (7) to only include those that contain unit tests (8, will usually have `Test` in the package name)
    - Update package *Weight* and test *Drop*s if applicable (9)
+     - See the [grade calculations](#grade-calculations) section for more information
 
 ![image](https://github.com/user-attachments/assets/4ed353c0-0caa-4355-bf8f-58201ad36ba8)
 
@@ -87,6 +88,20 @@ Click *Save* (5) to complete the assignment setup.
 ![image](https://github.com/user-attachments/assets/f5d2736b-4f82-4aac-80ef-64715901e0ce)
 
 5. After the builder tool processes, a window will open with the generated `autograder.zip` file.
+
+### Grade calculations
+
+The autograded template includes a few different ways to calculate assignment scores:
+- **Test count** will take the average of all unit tests run against the assignment. This is the default calculation method if `weight` and `drop_lowest` values are left as default in the `config.json` file.
+- **Drop lowest** will prevent a predetermined number of tests from counting against the score of a package. This is typically used when a student is asked to complete 3 of 4 problems to receive full credit, for example. In the config for the package to drop tests from, edit the `drop_lowest` attribute to be the number of tests to ignore.
+- **Package weight** will set the maximum score of a package to a predetermined value rather than averaging all tests together. Edit the `weight` of a package to a nonnegative number to enable. Zero is supported to prevent a package from contributing to the overall score. All weights must be set if one package is changed (cannot be `-1` when using weights) and the weights must add up to the autograder score set on Gradescope.
+
+The autograder will select the proper calculation method based on the data in `config.json`.
+
+Calculation method priority:
+1. Drop lowest (supports weighted packages)
+2. Package weight
+3. Test count
 
 ## Upload the autograder
 
