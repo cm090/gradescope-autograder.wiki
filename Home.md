@@ -9,7 +9,7 @@ This is a feature-rich JUnit autograding solution for Gradescope programming ass
 This repository includes autograder templates for the four types of programming assignments used in CSSE220 (Rose-Hulman's introduction to OOP course):
 - Homework with JUnit tests. When student code is uploaded to Gradescope, it runs against the provided tests and outputs a score based on how many passed.
 - Exam with JUnit tests. Similar to the previous template but allows students to download starter code. They will first upload a small file to the assignment, and Gradescope will provide a link to download a Java package.
-- Manually graded homework. Students will upload their files to Gradescope, which are to be graded offline and by hand. This is commonly used for graphics assignments and other programs where JUnit tests would be infeasible. This template will check to ensure all necessary files are submitted.
+- Manually graded homework. Students will upload their files to Gradescope, which are to be graded offline and by hand. This is commonly used for programs where JUnit tests would be infeasible. This template will check to ensure all necessary files are submitted.
 - Manually graded exams. Students will upload a small file to retrieve starter code, then upload their solutions when finished. Submissions are to be downloaded and graded by hand. This template will check to ensure all necessary files are submitted.
 
 ## Acknowledgements
