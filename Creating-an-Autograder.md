@@ -7,11 +7,11 @@ This document provides a step-by-step guide to creating a Gradescope assignment 
 1. Navigate to the Gradescope course page.
 2. Click on the *Assignments* tab (1) and select the *Create Assignment* button (2).
 
-![image](https://github.com/user-attachments/assets/5e92a802-f269-469f-956d-3d05ad96785d)
+   ![image](https://github.com/user-attachments/assets/5e92a802-f269-469f-956d-3d05ad96785d)
 
 3. Choose *Programming Assignment* (1) as the assignment type and click *Next* (2).
 
-![image](https://github.com/user-attachments/assets/33d339c0-2b04-436a-9d33-640f552975a8)
+   ![image](https://github.com/user-attachments/assets/33d339c0-2b04-436a-9d33-640f552975a8)
 
 4. Provide the required information for the assignment:
    - Assignment name (1)
@@ -21,15 +21,15 @@ This document provides a step-by-step guide to creating a Gradescope assignment 
 
    It is also recommended to enable manual grading (5) to change point values outside of what the autograder provides. This guide assumes the option is checked. Click the *Create Assignment* button (6) to continue.
 
-![image](https://github.com/user-attachments/assets/0073a26f-5b20-4e12-9dfb-003291802383)
+   ![image](https://github.com/user-attachments/assets/0073a26f-5b20-4e12-9dfb-003291802383)
 
 5. You will then be prompted to create the assignment outline. The autograder point value has been set for you. Add a *New Question* (1) with the title `Manual Grading` (2) and a point value of `0` (3). Click *Save Outline* (4) to continue.
 
-![image](https://github.com/user-attachments/assets/7409e824-6b82-4bd3-b025-0d0e0b3d5ae1)
+   ![image](https://github.com/user-attachments/assets/7409e824-6b82-4bd3-b025-0d0e0b3d5ae1)
 
 6. Select the *Create Rubric* tab (1) from the sidebar. Under the *Manual Grading* item, open the *Rubric Settings* (2). Uncheck both *Score Bounds* options (3, *Ceiling* and *Floor*) and click *Save* (4).
 
-![image](https://github.com/user-attachments/assets/c509dda6-4529-4485-86b5-d36958fcf038)
+   ![image](https://github.com/user-attachments/assets/c509dda6-4529-4485-86b5-d36958fcf038)
 
 7. Select the *Settings* tab (1) from the sidebar. Ensure the assignment is linked to a grade item in Moodle (2). Before the *Autograder Settings* section, disable the options to upload files from *GitHub* and *Bitbucket* (3). Use one of the following options to populate the *Ignored Files* textbox (4):
    - Allow specific files only (duplicate `!NameOfAllowedFile.java` for each file to include)
@@ -50,8 +50,9 @@ This document provides a step-by-step guide to creating a Gradescope assignment 
 
 Click *Save* (5) to complete the assignment setup.
 
-![image](https://github.com/user-attachments/assets/a996585e-d131-4393-a1fd-f88b14dc563c)
-![image](https://github.com/user-attachments/assets/cb629767-dcd2-4eb2-ac8e-3f90d7f2aa76)
+   ![image](https://github.com/user-attachments/assets/a996585e-d131-4393-a1fd-f88b14dc563c)
+
+   ![image](https://github.com/user-attachments/assets/cb629767-dcd2-4eb2-ac8e-3f90d7f2aa76)
 
 ## Build the autograder
 
@@ -79,13 +80,13 @@ Click *Save* (5) to complete the assignment setup.
    - Update package *Weight* and test *Drop*s if applicable (9)
      - See the [grade calculations](#grade-calculations) section for more information
 
-![image](https://github.com/user-attachments/assets/4ed353c0-0caa-4355-bf8f-58201ad36ba8)
+   ![image](https://github.com/user-attachments/assets/4ed353c0-0caa-4355-bf8f-58201ad36ba8)
 
-![image](https://github.com/user-attachments/assets/fa201cdb-59ff-484c-b623-c383010c4a58)
+   ![image](https://github.com/user-attachments/assets/fa201cdb-59ff-484c-b623-c383010c4a58)
 
-![image](https://github.com/user-attachments/assets/53ed4cfb-acbc-41d2-b3d9-e73968ca5fd6)
+   ![image](https://github.com/user-attachments/assets/53ed4cfb-acbc-41d2-b3d9-e73968ca5fd6)
 
-![image](https://github.com/user-attachments/assets/f5d2736b-4f82-4aac-80ef-64715901e0ce)
+   ![image](https://github.com/user-attachments/assets/f5d2736b-4f82-4aac-80ef-64715901e0ce)
 
 5. After the builder tool processes, a window will open with the generated `autograder.zip` file.
 
@@ -114,7 +115,7 @@ Calculation method priority:
    - Base Image Variant: JDK 17
 5. Click the *Update Autograder* button (4) and wait for the *Image Status* to display as *built* (5).
 
-![image](https://github.com/user-attachments/assets/df84c29f-3638-471d-aca2-62f354db43cd)
+   ![image](https://github.com/user-attachments/assets/df84c29f-3638-471d-aca2-62f354db43cd)
 
 ## Test the autograder
 
