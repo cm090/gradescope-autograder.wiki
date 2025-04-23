@@ -17,11 +17,9 @@ This document provides a step-by-step guide to exporting submissions from Grades
 1. Download the file tool from [link.canon.click/autograder/filetool](https://link.canon.click/autograder/filetool).
 2. Make sure JDK17 or higher is installed on your computer. The file tool will not open if JDK is missing. You can download the correct version of OpenJDK [here](https://learn.microsoft.com/en-us/java/openjdk/download#openjdk-17).
 3. Double click the downloaded `AutograderFileTool.jar` file to open.
-4. Follow the instructions in the window to select the starter code directory (1), student submission directory (2), and output location (3, optional). Click *GENERATE STUDENT PROJECTS FOR GRADING* (4) to process the submissions.
+4. Follow the instructions in the window to select the starter code directory (1), student submission directory (2), output location (3, optional), and grading mode (not shown). Click *GENERATE STUDENT PROJECTS FOR GRADING* (4) to process the submissions.
 
    **Hint:** the student submission directory should be `assignment_<number>_export` if exported from Gradescope.
-
-   **Recommendation:** Leave the *Anonymous grading* option (not shown) selected for submissions to be automatically sorted by upload time.
 
    ![image](https://github.com/user-attachments/assets/bd286d4f-d1ec-4a3c-a9db-b14ec714d340)
 
@@ -46,7 +44,7 @@ This document provides a step-by-step guide to exporting submissions from Grades
 
    ![image](https://github.com/user-attachments/assets/8cb90b5f-a09d-47da-b0f5-9d2b4ecf7caa)
 
-6. Select the *Root directory* option (1) and navigate to file tool output directory (2). Make sure *Add projects to working sets is enabled and the new working set you created is selected (3). Click *Finish* (4) to import the projects.
+6. Select the *Root directory* option (1) and navigate to file tool output directory (2). Make sure *Add projects to working sets* is enabled and the new working set you created is selected (3). Click *Finish* (4) to import the projects.
 
    ![image](https://github.com/user-attachments/assets/7386314a-cf1d-4afa-a9bd-42c4f9dcf2cd)
 
