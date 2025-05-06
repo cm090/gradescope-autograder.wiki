@@ -2,8 +2,6 @@
 
 This is a feature-rich JUnit autograding solution for Gradescope programming assignments. Unlike most existing autograder wrappers, this program does not require one to modify JUnit test files to work. Tests are wrapped in a decorator pattern so that results are captured and properly processed (including errors). Simply set your configuration, add any test packages you'd like to run against student code, and upload.
 
-**[View the slide deck](https://rosehulman-my.sharepoint.com/:p:/g/personal/marandcp_rose-hulman_edu/EXYmpASEhAlFoYsxFl5EzNsBoLHvTWkVYLqI-xAdULrIew?e=mbfegQ)**
-
 ## Use Cases
 
 This repository includes autograder templates for the four types of programming assignments used in CSSE220 (Rose-Hulman's introduction to OOP course):
@@ -14,7 +12,8 @@ This repository includes autograder templates for the four types of programming 
 
 ## Acknowledgements
 
-I would like to thank the following people:
+Thank you to all who have contributed to this project:
+
 - All former and current CSSE220 students and teaching assistants for their contributions to this project. They have rigorously tested the system and provided valuable feedback to make the autograder work for everyone.
 - Dr. Mark Hays for his support with Java test runners.
 - Dr. Ian Ludden for his motivation to implement new features for programming exams.
