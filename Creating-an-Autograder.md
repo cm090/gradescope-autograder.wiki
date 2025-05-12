@@ -75,8 +75,14 @@ Click *Save* (5) to complete the assignment setup.
    - Make sure the *Autograded* option is selected (3)
    - Navigate to the root directory of the starter code project (4, not `src`)
    - Select all `.java` files required for unit tests that will not be edited by the student (5)
+     - Best practice is to select all Java code files, then unselect the ones students are expected to modify (and upload) themselves.
    - Set the Type to `homework` if applicable (6)
-   - **IMPORTANT:** Edit the *Classes* list (7) to only include those that contain unit tests (8, will usually have `Test` in the package name)
+   - Update any other parameters if applicable:
+     - *Extra credit amount*: the number of tests (not packages) to mark as extra credit. Requires that package weights and drops are unchanged.
+     - *Starter code download*: link to download exam code. Change when creating an exam autograder.
+     - *Test visibility*: determine when test results are shown to students, if at all. Supported values are `hidden`, `after_due_date`, `after_published`, and `visible`.
+    - *Timeout seconds*: the amount of time a single test can run for before it automatically fails.
+   - **IMPORTANT:** Edit the *Classes* list (7) to only include those that contain unit tests that are meant for the autograder to run (8, will usually have `Test` in the package name)
    - Update package *Weight* and test *Drop*s if applicable (9)
      - See the [grade calculations](#grade-calculations) section for more information
 
