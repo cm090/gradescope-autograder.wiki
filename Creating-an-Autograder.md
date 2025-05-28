@@ -83,6 +83,11 @@ Click *Save* (5) to complete the assignment setup.
      - *Test visibility*: determine when test results are shown to students, if at all. Supported values are `hidden`, `after_due_date`, `after_published`, and `visible`.
     - *Timeout seconds*: the amount of time a single test can run for before it automatically fails.
    - **IMPORTANT:** Edit the *Classes* list (7) to only include those that contain unit tests that are meant for the autograder to run (8, will usually have `Test` in the package name)
+     - For example, if you have the following packages:
+       - `code` with starter code and a test runner
+       - `codeTest` with unit tests against starter code
+
+       you will select all Java files except for those the student will modify. In the package list editor, remove `code` and leave `codeTest` in the list. This is because `codeTest` has the unit test logic, but `code` only includes a runner file prior to student upload.
    - Update package *Weight* and test *Drop*s if applicable (9)
      - See the [grade calculations](#grade-calculations) section for more information
 
